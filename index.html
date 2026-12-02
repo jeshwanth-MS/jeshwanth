@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#about" class="nav-logo" id="nav-name">Portfolio</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section id="about" class="hero">
+      <div class="container">
+        <span class="badge" id="hero-branch">Branch / Role</span>
+        <h1>Hi, I'm <span class="highlight" id="hero-name">Your Name</span></h1>
+        <p class="bio" id="hero-bio">Your bio goes here.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#hobbies" class="btn btn-outline">Explore Hobbies</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <div class="skills-grid" id="skills-list">
+          <!-- Skills are inserted automatically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid" id="projects-list">
+          <!-- Projects are inserted automatically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies & Interests Section -->
+    <section id="hobbies" class="section">
+      <div class="container">
+        <h2 class="section-title">Hobbies &amp; Interests</h2>
+        
+        <!-- Interactive Add Hobby Input -->
+        <div class="add-hobby-box">
+          <input 
+            type="text" 
+            id="hobby-input" 
+            placeholder='Try typing "🎸 Guitar" and click Add...' 
+            aria-label="Add a new hobby"
+          />
+          <button type="button" id="add-hobby-btn" class="btn btn-primary">+ Add Hobby</button>
+        </div>
+
+        <div class="hobbies-grid" id="hobbies-list">
+          <!-- Hobbies are inserted automatically by script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Built by <span class="highlight" id="footer-name">Your Name</span></p>
+      <div class="social-links">
+        <a href="#" id="github-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#" id="linkedin-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
